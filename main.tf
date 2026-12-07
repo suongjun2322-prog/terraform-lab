@@ -16,7 +16,7 @@ terraform {
 } 
  
 resource "random_pet" "lab" { 
-  length = 3 
+  length = 4 
 } 
  
 output "pet_name" { 
